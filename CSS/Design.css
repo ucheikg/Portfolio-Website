@@ -1,0 +1,277 @@
+body{
+	
+	background-color: black;
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-Start;
+	align-items: center;
+	flex-wrap: wrap;
+	font-family: "press Start 2P", "consolas", "sans-serif";
+	color: white;
+	gap: 30px;
+
+}
+
+h1{
+	display: flex;
+	justify-content: flex-Start;
+	align-items: center;
+	align-items: space-evenly;
+	flex-wrap: wrap;
+}
+
+#ButtonBox{
+	
+	width: 100%;
+	border-style: 10px;
+	border-color: red;
+	display: flex;
+	justify-content: center;
+	flex-direction: row;
+	align-items: center;
+	gap: 100px;
+	flex-wrap: wrap;
+	
+}
+
+.MenuButtons{
+	
+	font-family: "press Start 2P", "consolas", "sans-serif";
+	font-size: 20px;
+	border-radius: 30px;
+	text-align: center;
+	cursor: pointer;
+	background-color: white;
+	
+	
+}
+
+#Skills{
+	color: black;
+	
+}
+
+#box{
+	
+	width: 70%;
+	height: 100%;
+	background-color: white;
+	
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-Start;
+	align-items: center;
+	align-items: space-evenly;
+	flex-wrap: wrap;
+	padding-top: 4%;
+	padding-bottom: 4%;
+	gap: 20px;
+}
+
+#SkillCriteria{
+	
+	width: 50%;
+	color: black;
+	
+}
+
+
+.profiency{
+	width: 85%;
+	height: 10%;
+	background-color: black;
+	color: white;
+	
+	padding: 4%;
+	
+	display: flex;
+	flex-direction: column;	
+	align-items: center;
+	align-items: space-evenly;
+	
+}
+
+.projectSpace{
+	width: 85%;
+	height: 10%;
+	
+	color: White;
+	
+	display: flex;
+	flex-direction: column;	
+	align-items: center;
+	align-items: space-evenly;
+	position:relative;
+}
+
+.SkillShow{
+	
+	width: 90%;
+	height: 5%;
+	padding: 1%;
+	
+	
+}
+
+.BarValue{
+	color: white;
+	font-size: 36px;
+	
+	
+}
+
+#CPlusBar{
+	
+	background: linear-gradient(to right, blue 57%, white 62%);
+	
+}
+
+#CSharpBar{
+	background: linear-gradient(to right, blue 45%, white 50%);
+}
+#HTMLBar{
+	
+	background: linear-gradient(to right,blue 63%, white 68%);
+}
+
+#CSSBar{
+	
+	background: linear-gradient(to right,blue 47%, white 52%);
+	
+}
+
+#PythonBar{
+	
+	background: linear-gradient(to right,blue 37%, white 42%);
+	
+}
+
+#JavaBar{
+	
+	background: linear-gradient(to right,blue 10%, white 15%);
+	
+}
+
+#ModellingBar{
+	
+	background: linear-gradient(to right,blue 35%, white 40%);
+}
+#ArduinoBar{
+	
+	background: linear-gradient(to right,blue 50%, white 55%);
+	
+}
+
+#UnityBar{
+	
+	background: linear-gradient(to right,blue 65%, white 70%);
+}
+
+#UnrealBar{
+	
+	background: linear-gradient(to right,blue 48%, white 53%);
+	
+}
+
+
+.Overlay{
+	
+	width:100%;
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+	flex-wrap; wrap;
+	box-sizing:border-box;
+	padding: 4%;
+	background:rgba(0, 0, 0, 0.60);
+	opacity: 0;
+	transition: 0.6s;
+	z-index: 2;
+}
+
+.Overlay:Hover{
+	
+	Opacity: 1;
+	
+}
+
+.classificationImage{
+
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 4%;
+    z-index: 1;
+	
+	
+}
+
+
+#RingAsylum{
+	
+	background-image: url("../Picture/RingAsylumBackground.png");
+	background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#EggEmperor{
+	
+	background-image: url("../Picture/EggEmperorBackground.png");
+	background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+	
+}
+
+#FilthsFolly{
+	
+	background-image: url("../Picture/FilthsFollyBackground.png");
+	background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+	
+}
+
+#Reelemin{
+	
+	background-image: url("../Picture/ReeleminBackground.png");
+	background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+	
+}
+
+#DinnersRequiem{
+	
+	background-image: url("../Picture/DinnerReqieumBackground.png");
+	background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#ShoutClub{
+	
+	background-color: black;
+	background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+	
+}
+
+#ProjectPickle{
+	
+	background-image: url("../Picture/ProjectPickleBackground.jpg");
+	background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#PhysicsEngine2D{
+	
+	background-image: url("../Picture/PhysicsEngineBackground.png");
+	background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+	
+}
