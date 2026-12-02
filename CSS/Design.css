@@ -127,7 +127,7 @@ h1{
 }
 
 #CSharpBar{
-	background: linear-gradient(to right, blue 45%, white 50%);
+	background: linear-gradient(to right, yellow 45%, white 50%);
 }
 #HTMLBar{
 	
@@ -136,25 +136,25 @@ h1{
 
 #CSSBar{
 	
-	background: linear-gradient(to right,blue 47%, white 52%);
+	background: linear-gradient(to right,yellow 47%, white 52%);
 	
 }
 
 #PythonBar{
 	
-	background: linear-gradient(to right,blue 37%, white 42%);
+	background: linear-gradient(to right,yellow 37%, white 42%);
 	
 }
 
 #JavaBar{
 	
-	background: linear-gradient(to right,blue 10%, white 15%);
+	background: linear-gradient(to right,red 10%, white 15%);
 	
 }
 
 #ModellingBar{
 	
-	background: linear-gradient(to right,blue 35%, white 40%);
+	background: linear-gradient(to right,yellow 35%, white 40%);
 }
 #ArduinoBar{
 	
