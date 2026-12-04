@@ -12,6 +12,20 @@ body{
 
 }
 
+#AboutBox{
+
+	display:flex;
+	justify-content: flex-Start;
+	width: 70%;
+	height: 100%;
+	align-items:center;
+	flex-wrap: wrap;
+	flex-direction: column;
+	color: black;
+	size: 36px;
+	gap: 50px;
+}
+
 h1{
 	display: flex;
 	justify-content: flex-Start;
