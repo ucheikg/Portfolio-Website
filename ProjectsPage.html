@@ -228,14 +228,17 @@
 					<h1>PhysicsEngine2D</h1>
 					
 					<p>
-						This is a beta version of a 2D physics engine built with C++ and SDL3 as 
-						a means of visualising and testing the physics system. It currently showcases 
-						acceleration, friction, user input, collision detection, flat-surface collisions, 
-						and point/edge collisions. The current collision framework is designed to handle 
-						terrain made from different combinations of line segments, allowing for a variety
-						of terrain shapes and configurations. The future development of this 2D physics 
-						engine will focus on implementing rigid-body calculations and expanding the physics 
-						simulation.
+						This project is a beta version of a 2D physics engine developed using C++ and 
+						SDL3, designed to visualise, test and demonstrate the underlying physics simulation.
+						The engine currently features acceleration, friction, user input, collision detection, 
+						flat-surface collisions, and point-to-edge collisions. Its collision detection system 
+						uses dot product calculations to determine whether a circular object is colliding with 
+						the face of a line segment or one of its endpoints. When a collision occurs along the line 
+						segment, the line's normal is used to calculate the collision response. When a collision occurs 
+						at either endpoint, the circle's normal is used instead. This approach allows the engine to support 
+						terrain constructed from different combinations of line segments, enabling a variety of shapes and 
+						configurations. Future development will focus on implementing rigid-body physics, improving collision 
+						response, and expanding the range and complexity of the physics simulations.
 					</p>
 					
 					
